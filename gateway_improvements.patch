@@ -1,0 +1,6 @@
+Key improvements needed:
+1. No CORS headers — any website can call this API
+2. Hardcoded Vultr IPs in source — should use env vars only
+3. No authentication on any endpoint
+4. SQLite DB on disk with no backup
+5. No rate limiting on API keys
